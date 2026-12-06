@@ -16,7 +16,7 @@ jobs:
       fail-fast: false
       matrix:
         app:
-          - GFH_UPS_Tracking_Checker_Qt
+          - GFH_UPS_Tracking_Checker
 
     steps:
       - name: Checkout

@@ -4,14 +4,14 @@ _year = _dt.date.today().year
 
 SPEC_DOC = f"""PyInstaller spec (PySide6/Qt build)
 Developed by www.3SVerse.com © {_year}
-Build command: pyinstaller GFH_UPS_Tracking_Checker_Qt.spec
+Build command: pyinstaller GFH_UPS_Tracking_Checker.spec
 """
 
 
 block_cipher = None
 
 a = Analysis(
-    ['GFH_UPS_Tracking_Checker_Qt.py'],
+    ['GFH_UPS_Tracking_Checker.py'],
     pathex=['.'],
     binaries=[],
     datas=[
@@ -110,7 +110,7 @@ exe = EXE(
     a.zipfiles,
     a.datas,
     [],
-    name='GFH_UPS_Tracking_Checker_Qt',
+    name='GFH_UPS_Tracking_Checker',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
